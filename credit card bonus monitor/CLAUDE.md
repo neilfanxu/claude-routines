@@ -126,6 +126,11 @@ Then state, per card:
 
 Note manufactured-spend options (PaySimply for taxes/bills, Plastiq for rent) where they would unlock an otherwise-unreachable tier, so the user can decide if the effort is worth it.
 
+**Watch "anniversary" / 12-month-spend tiers:** a tier like "15,000 points when you spend $12,000 within 12 months" only posts around the **account anniversary**, and the **second-year annual fee typically posts at the same time**. Always flag this:
+- The cardholder must keep the account open through month 12 to trigger it — cancelling early forfeits the tier.
+- They can usually cancel or downgrade right after the points post and request a **pro-rated annual-fee refund**.
+- The tier's points almost always outweigh the year-2 fee, but surface the timing so it isn't a surprise.
+
 ---
 
 ### 9 — Top 3 Notes
@@ -159,8 +164,8 @@ Send a push notification summarising:
 | 1 | Amex Aeroplan® Reserve | 150,000 Aeroplan pts | $2,700 | $599 × 2 yrs | $1,502¹ | $7.5k/3mo + $45k/12mo + purchase mo 15–17 | 17 months | ⚠️ HIGH | 🏆 All-time high |
 | 2 | Amex Platinum Card | 170,000 MR pts | $3,060 | $799 × 2 yrs | $1,462¹ | $10k/3mo + $45k/12mo + purchase mo 15–17 | 17 months | ⚠️ HIGH | 🏆 All-time high (tied Jun 2025) |
 | 3 | RBC Avion Visa Infinite | 70,000 Avion pts | $1,050 | $120 × 2 yrs | $810² | 35k auto on approval + $5k/6mo | 24 months | ✅ ACHIEVABLE | 🏆 Record high (ends Jul 15, 2026) |
-| 4 | TD Aeroplan Visa Infinite | 45,000 Aeroplan pts | $810 | $139 (waived yr 1) | $810 | $3k/90 days + $12k/12mo | 12 months | ✅ ACHIEVABLE | ➖ Standard offer |
-| 5 | CIBC Aeroplan Visa Infinite | 45,000 Aeroplan pts | $810 | $139 (waived yr 1) | $810 | $6k/6mo + $12k/12mo | 12 months | ✅ ACHIEVABLE | ➖ Standard offer |
+| 4 | CIBC Aeroplan Visa Infinite | 45,000 Aeroplan pts | $810 | $139 (waived yr 1) | $810 | $6k/6mo + $12k/12mo | 12 months | ✅ ACHIEVABLE | ➖ Standard offer |
+| 5 | TD Aeroplan Visa Infinite | 40,000 Aeroplan pts | $720 | $139 (waived yr 1) | $720 | $3k/90 days + $12k/12mo | 12 months | ✅ ACHIEVABLE | ➖ Standard offer |
 | 6 | BMO Ascend World Elite MC | 100,000 BMO Rewards pts | $670 | $150 (waived yr 1) | $670 | $5k/110d + $10k/180d + $20k/365d | 12 months | ⚠️ MODERATE | ➖ Standard offer |
 | 7 | Scotiabank Passport VI+ | 60,000 Scene+ pts | $600 | $150 | $450 | $2k/3mo + $10k/6mo + $40k/12mo | 12 months | ⚠️ PARTIAL | ➖ Standard offer |
 
@@ -184,7 +189,7 @@ Achievability key: ✅ achievable · ⚠️ stretch · ❌ out of reach without 
 | | 15,000 Avion | year-2 anniversary | mo 12+ | ⚠️ |
 | **TD Aeroplan** | 10,000 Aero | first purchase | — | ✅ |
 | | 15,000 Aero | $3,000 | 90 days | ✅ |
-| | 20,000 Aero | $12,000 | 12 mo | ✅ (exactly $1k/mo) |
+| | 15,000 Aero | $12,000 (anniversary) | 12 mo | ✅ (exactly $1k/mo) |
 | **CIBC Aeroplan** | 10,000 Aero | first purchase | — | ✅ |
 | | 10,000 Aero | $6,000 | 6 mo | ✅ |
 | | 25,000 Aero | $12,000 | 12 mo | ✅ |
@@ -195,14 +200,16 @@ Achievability key: ✅ achievable · ⚠️ stretch · ❌ out of reach without 
 | | 10,000 Scene+ | $10,000 | 6 mo | ⚠️ ($1.67k/mo) |
 | | 10,000 Scene+ | $40,000/yr (annual) | 12 mo | ❌ |
 
+> **Anniversary-tier note (TD, CIBC):** The final anniversary tier (TD 15k / CIBC 25k) requires $12,000 spend within 12 months and posts around the account anniversary — the same time the **second-year annual fee (~$139) posts**. Keep the card open through month 12 to earn it (cancelling early forfeits it), then cancel or downgrade and request a **pro-rated fee refund**. The points (~$270–450) far exceed the fee, so it's worth it either way — but don't cancel at month 11.
+
 ### Realistic Achievable Ranking (organic spend only — the ranking that matters)
 
 This reorders the headline table dramatically: cards whose top tiers need $45k/year collapse, and the "boring" fully-achievable Aeroplan cards rise to the top.
 
 | Rank | Card | Achievable pts | Realistic net | vs headline net |
 |------|------|---------------|--------------|-----------------|
-| 1 | **TD Aeroplan** | 45,000 (FULL) | **$810** | unchanged — all tiers reachable |
 | 1 | **CIBC Aeroplan** | 45,000 (FULL) | **$810** | unchanged — all tiers reachable |
+| 2 | **TD Aeroplan** | 40,000 (FULL) | **$720** | unchanged — all tiers reachable |
 | 3 | **RBC Avion** | 55,000 yr 1 | **$705** | unchanged — auto 35k + easy $5k |
 | 4 | BMO Ascend | ~45,000 (stretch) | ~$302 | $670 → $302 |
 | 5 | Scotiabank Passport | 40,000 | $250 (below $300) | $450 → $250 |
@@ -212,7 +219,7 @@ This reorders the headline table dramatically: cards whose top tiers need $45k/y
 **Takeaway:** The two Amex powerhouses are only worth it **with manufactured spend** (PaySimply/Plastiq to hit the first big tier). With MS to clear tier 1: Amex Platinum → ~130k = **$1,541 net**; Amex Aeroplan Reserve → ~110k = **$1,381 net**. Without MS, the fully-achievable TD/CIBC Aeroplan cards and RBC Avion are the genuine winners at this spend level.
 
 ### Top 3 Notes (June 19, 2026)
-1. **TD & CIBC Aeroplan (tie)** — The real winners at $1k/month: every tier is reachable on organic spend, first-year fee waived, and 45,000 Aeroplan ≈ $810 net each; can be held simultaneously (different issuers) for $1,620 combined.
+1. **CIBC & TD Aeroplan** — The real winners at $1k/month: every tier is reachable on organic spend and the first-year fee is waived. CIBC leads (45,000 ≈ $810 net) with TD just behind (40,000 ≈ $720); holdable together (different issuers) for ~$1,530 combined — watch the anniversary-tier fee timing on both.
 2. **RBC Avion Visa Infinite** — Best low-effort deal: 35,000 pts land on approval with zero spend, 20,000 more need only $833/month, and the fixed redemption chart means no award-seat hunting. Offer ends July 15 — apply within 26 days.
 3. **Amex Platinum / Aeroplan Reserve** — Enormous headline value ($1,400–1,500 net) but **only if you manufacture spend** to clear the $7.5k–$10k first tier; on organic $1k/month spend they're break-even or negative. Both at all-time highs, ending July 28.
 
