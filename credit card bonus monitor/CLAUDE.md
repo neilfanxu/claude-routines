@@ -50,18 +50,25 @@ Rules:
 ---
 
 ### 4 — Point Valuations
-Use these conservative CAD valuations. Update them if you find more current data from the sources above.
+Use these CAD valuations (tuned to this user's redemption style — a deliberate redeemer who will use alert tools and the RBC fixed chart). Update them if you find more current data from the sources above.
 
-| Program | Value per Point |
-|---------|----------------|
-| Amex Membership Rewards (MR) | 2.0¢ CAD |
-| Aeroplan | 1.5¢ CAD |
-| RBC Avion | 1.5¢ CAD |
-| Scene+ | 1.0¢ CAD (fixed) |
-| BMO Rewards | 0.67¢ CAD |
-| WestJet Dollars | 1.0¢ CAD |
-| TD Rewards | 0.5¢ CAD |
-| VIPorter | 1.22¢ CAD |
+| Program | Value per Point | Basis |
+|---------|----------------|-------|
+| Amex Membership Rewards (MR) | 1.8¢ CAD | = Aeroplan; MR transfers 1:1 to Aeroplan, so it can't be worth less. Slight optionality premium (Flying Blue, Avios, Virgin) ignored for simplicity. |
+| Aeroplan | 1.8¢ CAD | Above published "recommended" (1.4–1.6¢) but matches real achieved redemptions (AwardWallet ~1.86¢) when seats are found deliberately. |
+| RBC Avion | 1.5¢ CAD | Driven by the **Air Travel Redemption Schedule** (fixed chart), not transfer gymnastics. 1.3¢ lazy → 2.0¢+ strategic; 1.5¢ is the fair planning midpoint. |
+| Scene+ | 1.0¢ CAD (fixed) | Flat redemption rate. |
+| BMO Rewards | 0.67¢ CAD | Travel redemption. |
+| WestJet Dollars | 1.0¢ CAD | Capped value. |
+| TD Rewards | 0.5¢ CAD | — |
+| VIPorter | 1.22¢ CAD | — |
+
+**Key principle (MR = Aeroplan):** Amex MR's dominant exit is a 1:1 transfer to Aeroplan, so the two currencies are valued equally. Never set MR above Aeroplan by more than a token optionality premium.
+
+**Redemption notes (carry forward each run):**
+- **Aeroplan / MR need award availability** — there must be an award seat for the points to work. Hitting the 1.8¢ figure consistently means hunting availability. The user is a beginner at this; recommend an award-alert tool: **[seats.aero](https://seats.aero/aeroplan)** ($9.99/mo) tracks Aeroplan natively and sends SMS/email alerts. These tools *alert*, they do **not** auto-book — the user still books manually when pinged.
+- **RBC Avion's edge is the fixed chart** — the Air Travel Redemption Schedule needs **no award availability**: if a paid seat exists on any airline, points can buy it (no blackouts). Best value comes from booking near the top of each price band (e.g., 15k pts for a ~$340 flight ≈ 2.27¢). For a beginner this is often the *easier* path than Aeroplan award hunting.
+- **RBC → American Airlines AAdvantage** is a niche power-play: RBC is the only way to earn AAdvantage in Canada (no AA co-brand cards here), unlocking oneworld premium cabins with no fuel surcharges — but the ratio is poor (1,000 Avion → 750 AA, Elite/Privilege tier only). Scarcity value, not raw cpp.
 
 ---
 
@@ -104,7 +111,24 @@ Rank cards by **net value** (highest first). Include all columns below:
 
 ---
 
-### 8 — Top 3 Notes
+### 8 — Offer Tier Breakdown & Achievability
+The headline bonus number is often misleading, because most welcome offers are **tiered** — you earn a chunk for each spending milestone, and you keep whatever tiers you complete even if you don't hit them all. Big headline numbers frequently hide a final tier requiring far more spend than this user does (e.g., $45,000/year), which is unreachable at ~$1,000/month.
+
+In a **separate section** (not the main table — too much to cram in), break down each card's tiers. For each tier list:
+- **Reward** (points/cash for that tier)
+- **Spend trigger** (e.g., "$3,000 in first 90 days")
+- **Deadline** (the window for that tier)
+- **Achievability flag** at ~$1,000/month organic spend: ✅ achievable / ⚠️ stretch / ❌ out of reach (needs manufactured spend)
+
+Then state, per card:
+- **Headline points** (sum of all tiers) vs **Realistically achievable points** (sum of only ✅/⚠️ tiers at organic spend)
+- A **"realistic net value"** computed on achievable points only — this is the number that actually matters for this user, and it can reorder the rankings dramatically (boring fully-achievable cards often beat flashy cards whose top tiers are unreachable).
+
+Note manufactured-spend options (PaySimply for taxes/bills, Plastiq for rent) where they would unlock an otherwise-unreachable tier, so the user can decide if the effort is worth it.
+
+---
+
+### 9 — Top 3 Notes
 For the three highest net-value cards, add a one-sentence note covering:
 - Why it suits a ~$1,000/month spender (or a key caveat)
 - Any urgency (offer expiry)
@@ -112,12 +136,12 @@ For the three highest net-value cards, add a one-sentence note covering:
 
 ---
 
-### 9 — Urgent Deadlines
+### 10 — Urgent Deadlines
 Surface any offer expiring within **30 days** prominently at the top of the report with exact days remaining.
 
 ---
 
-### 10 — Notify
+### 11 — Notify
 Send a push notification summarising:
 - The top opportunity by net value
 - Any urgent deadlines (offers expiring within 30 days)
@@ -127,25 +151,70 @@ Send a push notification summarising:
 
 ## Reference: Last Run Results (June 19, 2026)
 
-### Ranked Table
+> Valuations applied: **MR = Aeroplan = 1.8¢, Avion = 1.5¢, Scene+ = 1.0¢, BMO Rewards = 0.67¢.**
+> ⚠️ This table ranks by **headline** net value (all tiers completed). See the **Offer Tier Breakdown** below for what's *realistically* achievable at ~$1,000/month — it reorders the list significantly.
 
 | Rank | Card | Welcome Bonus | Bonus Value | Annual Fee | Net Value | Spend Requirement | Timeline | Feasibility | Historical? |
 |------|------|--------------|------------|-----------|-----------|------------------|----------|-------------|-------------|
-| 1 | Amex Platinum Card | 170,000 MR pts | $3,400 | $799 × 2 yrs | $1,802¹ | $10k/3mo + $45k/12mo + purchase mo 15–17 | 17 months | ⚠️ HIGH | 🏆 All-time high (tied Jun 2025) |
-| 2 | Amex Aeroplan® Reserve | 150,000 Aeroplan pts | $2,250 | $599 × 2 yrs | $1,052¹ | $7.5k/3mo + $45k/12mo + purchase mo 15–17 | 17 months | ⚠️ HIGH | 🏆 All-time high |
+| 1 | Amex Aeroplan® Reserve | 150,000 Aeroplan pts | $2,700 | $599 × 2 yrs | $1,502¹ | $7.5k/3mo + $45k/12mo + purchase mo 15–17 | 17 months | ⚠️ HIGH | 🏆 All-time high |
+| 2 | Amex Platinum Card | 170,000 MR pts | $3,060 | $799 × 2 yrs | $1,462¹ | $10k/3mo + $45k/12mo + purchase mo 15–17 | 17 months | ⚠️ HIGH | 🏆 All-time high (tied Jun 2025) |
 | 3 | RBC Avion Visa Infinite | 70,000 Avion pts | $1,050 | $120 × 2 yrs | $810² | 35k auto on approval + $5k/6mo | 24 months | ✅ ACHIEVABLE | 🏆 Record high (ends Jul 15, 2026) |
-| 4 | TD Aeroplan Visa Infinite | 45,000 Aeroplan pts | $675 | $139 (waived yr 1) | $675 | $3k/90 days + $12k/12mo | 12 months | ✅ ACHIEVABLE | ➖ Standard offer |
-| 5 | CIBC Aeroplan Visa Infinite | 45,000 Aeroplan pts | $675 | $139 (waived yr 1) | $675 | $6k/6mo + $12k/12mo | 12 months | ✅ ACHIEVABLE | ➖ Standard offer |
+| 4 | TD Aeroplan Visa Infinite | 45,000 Aeroplan pts | $810 | $139 (waived yr 1) | $810 | $3k/90 days + $12k/12mo | 12 months | ✅ ACHIEVABLE | ➖ Standard offer |
+| 5 | CIBC Aeroplan Visa Infinite | 45,000 Aeroplan pts | $810 | $139 (waived yr 1) | $810 | $6k/6mo + $12k/12mo | 12 months | ✅ ACHIEVABLE | ➖ Standard offer |
 | 6 | BMO Ascend World Elite MC | 100,000 BMO Rewards pts | $670 | $150 (waived yr 1) | $670 | $5k/110d + $10k/180d + $20k/365d | 12 months | ⚠️ MODERATE | ➖ Standard offer |
 | 7 | Scotiabank Passport VI+ | 60,000 Scene+ pts | $600 | $150 | $450 | $2k/3mo + $10k/6mo + $40k/12mo | 12 months | ⚠️ PARTIAL | ➖ Standard offer |
 
-¹ Net value over 17 months, deducting two annual fees. Year-1-only net: Amex Platinum = $1,001 (90k pts − $799); Amex Aeroplan Reserve = $451 (70k pts − $599).
-² Net value over 24 months, deducting two annual fees. Year-1-only net = $705 (55k pts − $120 AF).
+¹ Net value over 17 months, deducting two annual fees. Year-1-only net: Amex Aeroplan Reserve = $661 (70k pts × 1.8¢ − $599); Amex Platinum = $821 (90k pts × 1.8¢ − $799).
+² Net value over 24 months, deducting two annual fees. Year-1-only net = $705 (55k pts × 1.5¢ − $120 AF).
+
+### Offer Tier Breakdown & Achievability (at ~$1,000/month organic spend)
+
+Achievability key: ✅ achievable · ⚠️ stretch · ❌ out of reach without manufactured spend
+
+| Card | Tier reward | Spend trigger | Window | At $1k/mo |
+|------|------------|--------------|--------|-----------|
+| **Amex Platinum** | 90,000 MR | $10,000 | 3 mo | ❌ (needs $3.3k/mo) |
+| | 40,000 MR | $45,000 total | 12 mo | ❌ (needs $3.75k/mo) |
+| | 40,000 MR | one purchase | mo 15–17 | ✅ |
+| **Amex Aeroplan Reserve** | 70,000 Aero | $7,500 | 3 mo | ❌ (needs $2.5k/mo) |
+| | 40,000 Aero | $45,000 total | 12 mo | ❌ |
+| | 40,000 Aero | one purchase | mo 15–17 | ✅ |
+| **RBC Avion** | 35,000 Avion | none (on approval) | — | ✅ |
+| | 20,000 Avion | $5,000 | 6 mo | ✅ ($833/mo) |
+| | 15,000 Avion | year-2 anniversary | mo 12+ | ⚠️ |
+| **TD Aeroplan** | 10,000 Aero | first purchase | — | ✅ |
+| | 15,000 Aero | $3,000 | 90 days | ✅ |
+| | 20,000 Aero | $12,000 | 12 mo | ✅ (exactly $1k/mo) |
+| **CIBC Aeroplan** | 10,000 Aero | first purchase | — | ✅ |
+| | 10,000 Aero | $6,000 | 6 mo | ✅ |
+| | 25,000 Aero | $12,000 | 12 mo | ✅ |
+| **BMO Ascend** | 45,000 BMO | $5,000 | 110 days | ⚠️ ($1.36k/mo) |
+| | 20,000 BMO | $10,000 | 180 days | ⚠️ ($1.67k/mo) |
+| | 35,000 BMO | $20,000 | 365 days | ❌ |
+| **Scotiabank Passport VI+** | 40,000 Scene+ | $2,000 | 3 mo | ✅ ($667/mo) |
+| | 10,000 Scene+ | $10,000 | 6 mo | ⚠️ ($1.67k/mo) |
+| | 10,000 Scene+ | $40,000/yr (annual) | 12 mo | ❌ |
+
+### Realistic Achievable Ranking (organic spend only — the ranking that matters)
+
+This reorders the headline table dramatically: cards whose top tiers need $45k/year collapse, and the "boring" fully-achievable Aeroplan cards rise to the top.
+
+| Rank | Card | Achievable pts | Realistic net | vs headline net |
+|------|------|---------------|--------------|-----------------|
+| 1 | **TD Aeroplan** | 45,000 (FULL) | **$810** | unchanged — all tiers reachable |
+| 1 | **CIBC Aeroplan** | 45,000 (FULL) | **$810** | unchanged — all tiers reachable |
+| 3 | **RBC Avion** | 55,000 yr 1 | **$705** | unchanged — auto 35k + easy $5k |
+| 4 | BMO Ascend | ~45,000 (stretch) | ~$302 | $670 → $302 |
+| 5 | Scotiabank Passport | 40,000 | $250 (below $300) | $450 → $250 |
+| 6 | Amex Aeroplan Reserve | 40,000 organic | **$121** | $1,502 → $121 ⚠️ |
+| 7 | Amex Platinum | 40,000 organic | **−$79** | $1,462 → −$79 ⚠️ |
+
+**Takeaway:** The two Amex powerhouses are only worth it **with manufactured spend** (PaySimply/Plastiq to hit the first big tier). With MS to clear tier 1: Amex Platinum → ~130k = **$1,541 net**; Amex Aeroplan Reserve → ~110k = **$1,381 net**. Without MS, the fully-achievable TD/CIBC Aeroplan cards and RBC Avion are the genuine winners at this spend level.
 
 ### Top 3 Notes (June 19, 2026)
-1. **Amex Platinum** — Rare all-time-high tied with June 2025; travel credits and lounge access partially offset the $799 AF, but the $10k/3-month hurdle requires manufactured spend (PaySimply, Plastiq) at a $1k/month budget. Offer ends July 28.
-2. **Amex Aeroplan Reserve** — All-time-high bonus with elite Air Canada perks (Maple Leaf Lounge, SQMs, 50K fast-track); $7.5k/3-month requirement is 2.5× budget but more reachable than the Platinum's threshold. Offer ends July 28.
-3. **RBC Avion Visa Infinite** — Best fully achievable deal: 35,000 points land on approval with zero spend required, remaining 20,000 pts need only $833/month over 6 months; modest $120 AF and multiple transfer partners. Offer ends July 15 — apply within 26 days.
+1. **TD & CIBC Aeroplan (tie)** — The real winners at $1k/month: every tier is reachable on organic spend, first-year fee waived, and 45,000 Aeroplan ≈ $810 net each; can be held simultaneously (different issuers) for $1,620 combined.
+2. **RBC Avion Visa Infinite** — Best low-effort deal: 35,000 pts land on approval with zero spend, 20,000 more need only $833/month, and the fixed redemption chart means no award-seat hunting. Offer ends July 15 — apply within 26 days.
+3. **Amex Platinum / Aeroplan Reserve** — Enormous headline value ($1,400–1,500 net) but **only if you manufacture spend** to clear the $7.5k–$10k first tier; on organic $1k/month spend they're break-even or negative. Both at all-time highs, ending July 28.
 
 ### Urgent Deadlines (as of June 19, 2026)
 | Deadline | Days Left | Card | Notes |
