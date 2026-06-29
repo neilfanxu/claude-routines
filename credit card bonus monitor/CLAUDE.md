@@ -154,27 +154,30 @@ Send a push notification summarising:
 
 ---
 
-## Reference: Last Run Results (June 22, 2026)
+## Reference: Last Run Results (June 29, 2026)
 
-> Valuations applied: **MR = Aeroplan = 1.8¢, Avion = 1.5¢, Scene+ = 1.0¢, BMO Rewards = 0.67¢.**
+> Valuations applied: **MR = Aeroplan = 1.8¢, Avion = 1.5¢, Scene+ = 1.0¢, BMO Rewards = 0.67¢, VIPorter = 1.22¢.**
 > ⚠️ This table ranks by **headline** net value (all tiers completed). See the **Offer Tier Breakdown** below for what's *realistically* achievable at ~$1,000/month — it reorders the list significantly.
 >
-> **Changes since June 19:** (1) Amex Gold Rewards newly identified — now #1 realistic pick at $830 net, fully achievable at $1k/mo. (2) BMO Ascend offer structure appears changed: first tier now 60k pts for $3k/3mo (achievable) vs. old 45k/$5k/110d (stretch) — verify at bmo.com before applying. (3) Scotiabank Passport now 9 days from expiry.
+> **Changes since June 22:** (1) Amex Platinum + Reserve are NOW within the 30-day expiry window (29 days to July 28) — both at all-time highs; action window closing. (2) Scotiabank Passport expires in **2 days** (July 1) — final alert, apply today or tomorrow. (3) RBC Avion record-high offer now 16 days left (July 15). (4) New entrant: BMO VIPorter World Elite MC evaluated for first time — up to $854 headline / $488 realistic with moderate manufactured spend. (5) CIBC Aeroplan: multiple sources now show a possible refreshed offer of 50k pts (10k first purchase + 20k for $6k/6mo + 20k anniversary); CIBC's own site still shows 45k — verify at cibc.com before applying.
 
 | Rank | Card | Welcome Bonus | Bonus Value | Annual Fee | Net Value | Spend Requirement | Timeline | Feasibility | Historical? |
 |------|------|--------------|------------|-----------|-----------|------------------|----------|-------------|-------------|
-| 1 | Amex Aeroplan® Reserve | 150,000 Aeroplan pts | $2,700 | $599 × 2 yrs | $1,502¹ | $7.5k/3mo + $45k/12mo + purchase mo 15–17 | 17 months | ⚠️ HIGH | 🏆 All-time high (ends Jul 28) |
-| 2 | Amex Platinum Card | 170,000 MR pts | $3,060 | $799 × 2 yrs | $1,462¹ | $10k/3mo + $45k/12mo + purchase mo 15–17 | 17 months | ⚠️ HIGH | 🏆 All-time high (ends Jul 28) |
-| 3 | Amex Gold Rewards Card | 60,000 MR pts | $1,080 | $250 | $830 | $1k/billing period × 12 months | 12 months | ✅ ACHIEVABLE (tight — must use as primary card) | ➖ Standard offer |
-| 4 | CIBC Aeroplan Visa Infinite | 45,000 Aeroplan pts | $810 | $139 (waived yr 1) | $810 | $6k/6mo + $12k/12mo | 12 months | ✅ ACHIEVABLE | ➖ Standard offer |
-| 5 | RBC Avion Visa Infinite | 70,000 Avion pts | $1,050 | $120 × 2 yrs | $810² | 35k auto on approval + $5k/6mo | 24 months | ✅ ACHIEVABLE | 🏆 Record high (ends Jul 15, 2026) |
-| 6 | TD Aeroplan Visa Infinite | 40,000 Aeroplan pts | $720 | $139 (waived yr 1) | $720 | $3k/90 days + $12k/12mo | 12 months | ✅ ACHIEVABLE | ➖ Standard offer |
-| 7 | BMO Ascend World Elite MC | 100,000 BMO Rewards pts | $670 | $150 (waived yr 1) | $670 | $3k/3mo + $50k/12mo³ | 12 months | ⚠️ MODERATE (yr1 tier achievable) | ➖ Standard offer |
-| 8 | Scotiabank Passport VI+ | 60,000 Scene+ pts | $600 | $150 | $450 | $2k/3mo + $10k/6mo + $40k/12mo | 12 months | ⚠️ PARTIAL | ➖ Standard offer |
+| 1 | Amex Aeroplan® Reserve | 150,000 Aeroplan pts | $2,700 | $599 × 2 yrs | $1,502¹ | $7.5k/3mo + $45k/12mo + purchase mo 15–17 | 17 months | ⚠️ HIGH | 🏆 All-time high (ends Jul 28, **29 days**) |
+| 2 | Amex Platinum Card | 170,000 MR pts | $3,060 | $799 × 2 yrs | $1,462¹ | $10k/3mo + $45k/12mo + purchase mo 15–17 | 17 months | ⚠️ HIGH | 🏆 All-time high (ends Jul 28, **29 days**) |
+| 3 | BMO VIPorter World Elite MC | 70,000 VIPorter pts | $854 | $0 (waived yr 1) | $854² | $5k/110d + $9k/180d + $18k/12mo | 12 months | ⚠️ HIGH (all tiers need manufactured spend) | ➖ Standard offer |
+| 4 | Amex Gold Rewards Card | 60,000 MR pts | $1,080 | $250 | $830 | $1k/billing period × 12 months | 12 months | ✅ ACHIEVABLE (tight — must use as primary card) | ➖ Standard offer |
+| 5 | CIBC Aeroplan Visa Infinite | 45,000 Aeroplan pts³ | $810 | $139 (waived yr 1) | $810 | First purchase + $6k/6mo + $12k/12mo | 12 months | ✅ ACHIEVABLE | ➖ Standard offer |
+| 6 | RBC Avion Visa Infinite | 70,000 Avion pts | $1,050 | $120 × 2 yrs | $810⁴ | 35k auto on approval + $5k/6mo + 15k anniversary | 24 months | ✅ ACHIEVABLE | 🏆 Record high (ends Jul 15, **16 days**) |
+| 7 | TD Aeroplan Visa Infinite | 40,000 Aeroplan pts | $720 | $139 (waived yr 1) | $720 | First purchase + $3k/90 days + $12k/12mo | 12 months | ✅ ACHIEVABLE | ➖ Standard offer |
+| 8 | BMO Ascend World Elite MC | 100,000 BMO Rewards pts | $670 | $150 (waived yr 1) | $670 | $3k/3mo + $50k/12mo⁵ | 12 months | ⚠️ MODERATE (yr1 tier achievable) | ➖ Standard offer |
+| 9 | Scotiabank Passport VI+ | 60,000 Scene+ pts | $600 | $150 | $450 | $2k/3mo + $10k/6mo + $40k/12mo | 12 months | ⚠️ PARTIAL | ➖ Standard offer (**expires Jul 1, 2 DAYS**) |
 
 ¹ Net value over 17 months, deducting two annual fees. Year-1-only net: Amex Aeroplan Reserve = $661 (70k pts × 1.8¢ − $599); Amex Platinum = $821 (90k pts × 1.8¢ − $799).
-² Net value over 24 months, deducting two annual fees. Year-1-only net = $705 (55k pts × 1.5¢ − $120 AF).
-³ BMO Ascend offer structure changed (confirmed June 2026): previously 45k/$5k/110d + 20k/$10k/180d + 35k/$20k/365d; now 60k/$3k/3mo + 40k/$50k/12mo. First tier (60k) now fully achievable at $1k/month; second tier ($50k/12mo) unreachable. Verify exact structure at bmo.com before applying.
+² BMO VIPorter headline net assumes all three tiers completed with manufactured spend. Organic achievable at $1k/mo = $0 (can't hit $5k/110d organically; ~$3,667 organic in that window). With moderate manufactured spend (PaySimply ~$1.3k for tier 1 + $3k for tier 2): 40k pts × 1.22¢ = **$488 net** (yr1 AF waived). VIPorter points have full value only on Porter Airlines routes; value may be lower if not a Porter flyer.
+³ Possible refresh to 50k (10k first purchase + 20k for $6k/6mo + 20k anniversary) per Prince of Travel and Milesopedia; CIBC's own site still shows 45k. Net if confirmed 50k: **$900** (50k × 1.8¢ − $0 AF yr1). Verify at cibc.com before applying.
+⁴ Net value over 24 months, deducting two annual fees. Year-1-only net = $705 (55k pts × 1.5¢ − $120 AF).
+⁵ BMO Ascend offer structure (confirmed June 2026): 60k pts for $3k/3mo (achievable) + 40k pts for $50k/12mo (unreachable). Valid until October 31, 2026.
 
 ### Offer Tier Breakdown & Achievability (at ~$1,000/month organic spend)
 
@@ -182,23 +185,26 @@ Achievability key: ✅ achievable · ⚠️ stretch · ❌ out of reach without 
 
 | Card | Tier reward | Spend trigger | Window | At $1k/mo |
 |------|------------|--------------|--------|-----------|
-| **Amex Platinum** | 90,000 MR | $10,000 | 3 mo | ❌ (needs $3.3k/mo) |
-| | 40,000 MR | $45,000 total | 12 mo | ❌ (needs $3.75k/mo) |
+| **Amex Platinum** | 90,000 MR | $10,000 | 3 mo | ❌ (needs $3.3k/mo; ~$7k MS in 3mo via PaySimply/Plastiq unlocks this tier — $742 net over 17mo with tiers 1+3) |
+| | 40,000 MR | $45,000 total | 12 mo | ❌ |
 | | 40,000 MR | one purchase | mo 15–17 | ✅ |
-| **Amex Aeroplan Reserve** | 70,000 Aero | $7,500 | 3 mo | ❌ (needs $2.5k/mo) |
+| **Amex Aeroplan Reserve** | 70,000 Aero | $7,500 | 3 mo | ❌ (needs $2.5k/mo; ~$4.5k MS in 3mo unlocks this tier — $782 net over 17mo with tiers 1+3) |
 | | 40,000 Aero | $45,000 total | 12 mo | ❌ |
 | | 40,000 Aero | one purchase | mo 15–17 | ✅ |
+| **BMO VIPorter** | 20,000 VIPorter | $5,000 | 110 days | ❌ organic (~$3,667 organic; ~$1,333 MS gap — manageable via PaySimply) |
+| | 20,000 VIPorter | $9,000 | 180 days | ❌ organic (~$6,000 organic; ~$3,000 MS gap) |
+| | 30,000 VIPorter | $18,000 | 12 mo | ❌ (~$6k MS gap on top of organic $12k) |
 | **Amex Gold Rewards** | 5,000 MR × 12 | $1,000/billing period | each of 12 months | ✅ (must route ALL spending to this card; user holds Cobalt — can't split spend or you lose any month under $1k) |
 | **CIBC Aeroplan** | 10,000 Aero | first purchase | — | ✅ |
 | | 10,000 Aero | $6,000 | 6 mo | ✅ |
 | | 25,000 Aero | $12,000 | 12 mo | ✅ |
 | **RBC Avion** | 35,000 Avion | none (on approval) | — | ✅ |
 | | 20,000 Avion | $5,000 | 6 mo | ✅ ($833/mo) |
-| | 15,000 Avion | year-2 anniversary | mo 12+ | ⚠️ |
+| | 15,000 Avion | year-2 anniversary | mo 12+ | ⚠️ (must keep card open yr 2, then cancel + request pro-rated refund) |
 | **TD Aeroplan** | 10,000 Aero | first purchase | — | ✅ |
 | | 15,000 Aero | $3,000 | 90 days | ✅ |
 | | 15,000 Aero | $12,000 (anniversary) | 12 mo | ✅ (exactly $1k/mo) |
-| **BMO Ascend** (new structure) | 60,000 BMO | $3,000 | 3 mo | ✅ ($1k/mo exactly) |
+| **BMO Ascend** | 60,000 BMO | $3,000 | 3 mo | ✅ ($1k/mo exactly) |
 | | 40,000 BMO | $50,000 | 12 mo | ❌ |
 | **Scotiabank Passport VI+** | 40,000 Scene+ | $2,000 | 3 mo | ✅ ($667/mo) |
 | | 10,000 Scene+ | $10,000 | 6 mo | ⚠️ ($1.67k/mo) |
@@ -208,32 +214,33 @@ Achievability key: ✅ achievable · ⚠️ stretch · ❌ out of reach without 
 
 ### Realistic Achievable Ranking (organic spend only — the ranking that matters)
 
-**New this run:** Amex Gold Rewards enters at #1 — fully achievable at exactly $1k/month, $830 net. BMO Ascend rises from ~$302 to $402 due to improved first-tier structure.
+**No change in top 4 this run.** BMO VIPorter added as new entrant — $0 organic, $488 with moderate manufactured spend. Amex Platinum/Reserve MS-assisted net values recalculated for clarity. Scotiabank Passport expires in 2 days.
 
 | Rank | Card | Achievable pts | Realistic net | vs headline net |
 |------|------|---------------|--------------|-----------------|
-| 1 | **Amex Gold Rewards** | 60,000 MR (FULL — must use as primary card; can't split with Cobalt) | **$830** | NEW entry — all tiers achievable if spending consolidated |
-| 2 | **CIBC Aeroplan** | 45,000 (FULL) | **$810** | unchanged |
+| 1 | **Amex Gold Rewards** | 60,000 MR (FULL — must consolidate all spend; can't split with Cobalt) | **$830** | unchanged |
+| 2 | **CIBC Aeroplan** | 45,000 (FULL; possibly 50k — verify) | **$810** (→ $900 if 50k confirmed) | unchanged |
 | 3 | **TD Aeroplan** | 40,000 (FULL) | **$720** | unchanged |
 | 4 | **RBC Avion** | 55,000 yr 1 | **$705** | unchanged |
-| 5 | BMO Ascend (new structure) | 60,000 | **$402** | was ~$302 under old structure |
-| 6 | Scotiabank Passport | 40,000 | $250 (below $300) | $450 → $250 |
-| 7 | Amex Aeroplan Reserve | 40,000 organic | **$121** | $1,502 → $121 ⚠️ |
-| 8 | Amex Platinum | 40,000 organic | **−$79** | $1,462 → −$79 ⚠️ |
+| 5 | **BMO Ascend** | 60,000 (first tier only) | **$402** | unchanged |
+| 6 | **BMO VIPorter** | 0 organic / 40,000 with MS tiers 1+2 | **$0 organic / $488 with MS** | NEW entrant |
+| 7 | Scotiabank Passport | 40,000 | $250 (below $300) | $450 → $250 (**expires Jul 1 — 2 days**) |
+| 8 | Amex Aeroplan Reserve | 40k organic only | **$121 organic** / **$782 with MS (tier 1 + tier 3)** | $1,502 → $121 organic ⚠️ |
+| 9 | Amex Platinum | 40k organic only | **−$79 organic** / **$742 with MS (tier 1 + tier 3)** | $1,462 → −$79 organic ⚠️ |
 
-**Takeaway:** Amex Gold Rewards is the new #1 realistic pick for this user — fully achievable at $1k/month with no fee waiver needed, netting $830 on a standard offer. Key caveat: user holds Cobalt and cannot split spend — all $1k/month must go on the Gold for 12 months. The CIBC + TD Aeroplan pair ($1,530 combined organic net) remains the strongest diversified no-fee-year-1 strategy. Amex Platinum / Reserve are only worth it **with manufactured spend** (PaySimply/Plastiq to clear tier 1): Amex Platinum → ~130k pts = **$1,541 net**; Amex Reserve → ~110k pts = **$1,381 net**.
+**Takeaway:** Rankings unchanged at the top. CIBC + TD Aeroplan pair ($1,530 combined organic net, AF waived year 1 on both) remains the strongest no-effort diversified strategy — apply to both simultaneously since they're different issuers. Amex Gold ($830, no expiry pressure) is still the best single-card organic pick. The Amex Platinum and Reserve are only worth it **with manufactured spend** (PaySimply/Plastiq to clear tier 1): Platinum → 130k pts = **$742 net over 17mo**; Reserve → 110k pts = **$782 net over 17mo**. Both expire July 28 — **29 days left**, now in the urgent window. BMO VIPorter ($488 with ~$4.3k MS over 6 months, AF waived) is a new option if comfortable with manufactured spend and Porter Airlines routes.
 
-### Top 3 Notes (June 22, 2026)
-1. **Amex Gold Rewards** (NEW — #1 realistic) — Earns 5,000 MR per billing period when spending $1,000, totalling 60,000 pts ($1,080 value) over 12 months, minus $250 AF = $830 net — fully achievable on organic spend. Caveat: user holds Amex Cobalt and must consolidate all monthly spending onto the Gold for 12 months, forgoing Cobalt's earnings during that window. Standard offer, no expiry pressure.
-2. **CIBC Aeroplan** ($810) & **TD Aeroplan** ($720) — Still the no-brainer pair: first-year fee waived, every tier achievable organically, different issuers so both holdable simultaneously for ~$1,530 combined net. Keep each open through month 12 before cancelling to capture the anniversary tier, then request a pro-rated fee refund.
-3. **RBC Avion Visa Infinite** — Easiest entry: 35,000 pts on approval with zero spend required, 20,000 more for $833/month × 6, and the fixed redemption chart means no award-seat hunting needed. **Record-high offer ends July 15 — only 23 days left.**
+### Top 3 Notes (June 29, 2026)
+1. **Amex Gold Rewards** (#1 realistic, $830) — Earns 5,000 MR/billing period on $1,000 spend; fully achievable at $1k/month over 12 months. Caveat: must consolidate all spend on Gold, forgoing Cobalt's category bonuses for a year. Standard offer, no expiry pressure — no urgency to rush.
+2. **CIBC Aeroplan** (#2, $810) & **TD Aeroplan** (#3, $720) — Best pair play: AF waived year 1 on both, all tiers achievable organically at $1k/mo, different issuers so both holdable at once for ~$1,530 combined net. Hold each through month 12 to capture the anniversary tier before cancelling. CIBC offer may have been refreshed to 50k — verify before applying.
+3. **RBC Avion Visa Infinite** (#4 realistic, $705 yr-1) — Easiest entry: 35k pts on approval with no spending required; fixed redemption chart means no award-seat hunting. **Record-high 70k offer ends July 15 — only 16 days left.** Apply this week to lock it in.
 
-### Urgent Deadlines (as of June 22, 2026)
+### Urgent Deadlines (as of June 29, 2026)
 | Deadline | Days Left | Card | Notes |
 |----------|-----------|------|-------|
-| July 1, 2026 | **9 days** | Scotiabank Passport Visa Infinite+ | First-tier achievable net = $250 (below $300 threshold); side value: 6 airport lounge passes + no-FX fee. **Last chance — must apply by July 1.** |
-| July 15, 2026 | 23 days | RBC Avion Visa Infinite | Top low-effort achievable pick — record-high 70k offer |
-| July 28, 2026 | 36 days | Amex Platinum + Amex Aeroplan Reserve | Both at all-time highs (outside 30-day window but rising urgency next run) |
+| July 1, 2026 | **2 days** | Scotiabank Passport Visa Infinite+ | Achievable net = $250 (below $300 threshold) but side perks (6 lounge passes, no-FX fee) add standalone value. **Expires tomorrow — apply today or don't.** |
+| July 15, 2026 | **16 days** | RBC Avion Visa Infinite | Top low-effort achievable pick at $705 yr-1 net; record-high 70k offer. Apply within the next week to leave processing buffer. |
+| July 28, 2026 | **29 days** | Amex Platinum + Amex Aeroplan Reserve | Both at all-time highs. **Now inside the 30-day window.** Only worth it with manufactured spend (PaySimply/Plastiq for tier 1). Amex Platinum nets $742 / Reserve nets $782 over 17mo if tier 1 completed. |
 
 ---
 
